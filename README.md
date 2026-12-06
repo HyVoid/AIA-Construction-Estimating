@@ -15,7 +15,7 @@
 > ### Explore & Test the Workflow
 >
 > - 🌐 **Test the Estimating Logic Free in Your Browser (No Signup):**
->   [**Launch the Free Interactive AIA Construction Estimator →**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
+>   [**Launch the Free Interactive AIA Construction Estimator →**](https://hyvoid.github.io/AIA-Construction-Estimating/)
 >   *Verify how assemblies, labor burden, and O&P markup-vs-margin math work live before downloading anything.*
 > - 📥 **Full 8-Tab Offline Excel Workbook (One-Time Purchase · 30-Day Money-Back Guarantee):**
 >   [**View Full Specifications & Get the Offline `.xlsx` Workbook on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
@@ -103,7 +103,7 @@ Paste raw quantities from **Bluebeam Revu, PlanSwift, STACK, or PDF plans** and 
 
 ### Step 3: Audit Cost Ratios & Review the AIA Summary (`Calculation Engine` & `AIA Estimate Summary`)
 Verify your **Hard Costs vs. Soft Costs**, **Labor/Material/Equipment/Subcontract mix**, true **Gross Margin %**, and division-level **CSI / AIA totals** before issuing your proposal.
-- 👉 [**Try this calculation flow live in the Free Browser Calculator**](https://hyvoid.github.io/aia-construction-cost-tracker-excel/)
+- 👉 [**Try this calculation flow live in the Free Browser Calculator**](https://hyvoid.github.io/AIA-Construction-Estimating/)
 
 ### Step 4: Transition Directly Into Post-Award Cost Tracking (`Cost Tracking` & `SmartSheet Export`)
 When the contract is awarded, there is no need to rebuild a separate budget sheet. Your approved estimate locks in as your **Budget Baseline** on `Cost Tracking`—log actual field expenses to monitor **Variance (\$ and %)** and **Remaining Budget**, or export structured CSV rows via `SmartSheet Export`.
