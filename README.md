@@ -125,14 +125,6 @@ When the contract is awarded, there is no need to rebuild a separate budget shee
 > **Want to review the full workbook contents, licensing details, and instant download options?**
 > 👉 [**View the Full AIA Construction Estimating & Cost Tracking Workbook on Theseus Workshop →**](https://theseusworkshop.com/l/odfkie?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=aia-construction-cost-tracker)
 
-<details>
-<summary>👀 <strong>Inspect All 8 Worksheet Tabs Before Downloading (Read-Only Google Sheets Structure Preview)</strong></summary>
-
-**[Open Read-Only Structure Preview in Google Sheets](https://docs.google.com/spreadsheets/d/1NyQQFaYIsO13M8Zu79sKa1q4UZItIslJ/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
-
-*Compatibility Note: This workbook uses native Microsoft Excel functions. Google Sheets' online previewer may show occasional `#NAME?` artifacts on Excel-specific formulas—these are preview-only differences and do not appear when opened locally in Microsoft Excel.*
-
-</details>
 
 ---
 
