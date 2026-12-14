@@ -297,7 +297,7 @@ This workbook is maintained and improved through practical contractor use and us
 
 - **Questions & workflow fit:** [Ask about quantity takeoff, cost assemblies, AIA-style bid summaries, Schedule of Values, or budget tracking](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Suggest missing cost-control workflows, validation rules, reports, or construction cost structures](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or formula mismatch:** [Open the AIA construction cost tracker bug report form](https://github.com/HyVoid/aia-construction-cost-tracker-excel/issues/new?template=bug-report.yml)
+- **Report a bug or formula mismatch:** [Open the AIA construction cost tracker bug report form](https://github.com/HyVoid/AIA-Construction-Estimating/issues/new?template=bug-report.yml)
 - **Product updates & changelog:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 _Privacy reminder: When reporting a mismatch, identify the affected worksheet, cost code, input type, and expected versus actual result using anonymized or sample figures only. Do not attach live bids, client estimates, subcontractor pricing, wage records, or confidential project documents._
@@ -320,7 +320,7 @@ If your construction workflow spans adjacent estimating, takeoff, or post-award 
 - **[Construction Monthly CVR & Accruals Excel Template (Free · \$0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — Reconcile certified value, unbilled site accruals, variation risk, and EAC profit forecasts at month-end *(also a free offline way to inspect our Excel craftsmanship)*.
 - **[Foundation Quantity Takeoff, Rebar BBS & BOQ Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes ($m^3$), formwork areas ($m^2$), earthwork quantities, bar bending schedules (BBS), and priced substructure BOQs.
 - **[Construction Estimating & BOQ Workbench](https://github.com/HyVoid/construction-estimating)** — Standardize large multi-trade tender BOQ estimating and reusable cost libraries with Procore WBS budget exports.
-- **[Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel)** — Manage change orders, SOV progress billings, retainage holdbacks, subcontractor payables, and rolling cash flow across a project lifecycle.
+- **[Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management)** — Manage change orders, SOV progress billings, retainage holdbacks, subcontractor payables, and rolling cash flow across a project lifecycle.
 - **[Residential BOQ Template](https://github.com/HyVoid/residential-boq-template)** — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
 
 ---
