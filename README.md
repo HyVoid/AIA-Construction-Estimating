@@ -321,7 +321,7 @@ If your construction workflow spans adjacent estimating, takeoff, or post-award 
 - **[Foundation Quantity Takeoff, Rebar BBS & BOQ Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes ($m^3$), formwork areas ($m^2$), earthwork quantities, bar bending schedules (BBS), and priced substructure BOQs.
 - **[Construction Estimating & BOQ Workbench](https://github.com/HyVoid/construction-estimating)** — Standardize large multi-trade tender BOQ estimating and reusable cost libraries with Procore WBS budget exports.
 - **[Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management)** — Manage change orders, SOV progress billings, retainage holdbacks, subcontractor payables, and rolling cash flow across a project lifecycle.
-- **[Residential BOQ Template](https://github.com/HyVoid/residential-boq-template)** — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
+- **[Residential BOQ Template](https://github.com/HyVoid/Residential-Construction-Estimating)** — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
 
 ---
 
